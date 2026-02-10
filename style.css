@@ -1,0 +1,155 @@
+/* Basic reset */
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; }
+
+/* Two-column layout */
+.page {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  flex: 0 0 38%;
+  background-image: url("assets/images/leaves.jpg");
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.main {
+  flex: 1;
+  background: #f3f4f6;
+  display: flex;
+  flex-direction: column;
+}
+.logo-banner {
+    position: absolute;
+    top: 20%;
+    left: 0;
+    right: 0;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  
+    padding: 16px 0;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  
+  .logo {
+    height: 80px;
+  }
+  
+  .logo-text {
+    color: white;
+    font-size: 64px;
+    letter-spacing: 2px;
+    font-weight: 700;
+  }
+  .logo-banner {
+    position: absolute;
+    top: 20%;
+    left: 0;
+    right: 0;
+  
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+  
+    padding: 16px 0;
+    background: rgba(0, 0, 0, 0.5);
+  }
+  
+  .logo {
+    height: 80px;
+  }
+  
+  .logo-text {
+    color: white;
+    font-size: 64px;
+    letter-spacing: 2px;
+    font-weight: 700;
+  }
+  .intro {
+    padding: 48px 48px 24px;
+    font-weight: 600;
+    max-width: 800px;
+  }
+  
+  .form-section {
+    background: white;
+    padding: 24px 48px 32px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.12);
+  }
+  
+  .form-section h2 {
+    margin: 0 0 20px;
+  }
+  .fields {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 48px;
+    max-width: 720px;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  label {
+    font-size: 11px;
+    letter-spacing: 1.5px;
+    margin-bottom: 6px;
+    color: #111827;
+  }
+  
+  input {
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 14px;
+    outline: none;
+  }
+  
+  /* Focus variation */
+  input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 3px 8px rgba(37, 99, 235, 0.2);
+  }
+  
+  /* Invalid password variation */
+  input[type="password"]:invalid {
+    border-color: #dc2626;
+  }
+  .actions {
+    padding: 28px 48px;
+  }
+  
+  .btn {
+    background: #596D48;
+    color: white;
+    border: none;
+    padding: 14px 44px;
+    border-radius: 8px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 6px 10px rgba(0,0,0,0.12);
+  }
+  
+  .btn:hover {
+    filter: brightness(0.95);
+  }
+  
+  .login {
+    margin-top: 18px;
+  }
+  
+  .login a {
+    color: #596D48;
+    font-weight: 700;
+    text-decoration: none;
+  }
+  
